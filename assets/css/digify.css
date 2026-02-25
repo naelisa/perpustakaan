@@ -1,0 +1,127 @@
+/* ===== BRAND ===== */
+.logo-d {
+  font-family: "Cinzel", serif;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: 700;
+  font-size: 35px;
+  letter-spacing: 1px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #ff69b4 !important;
+  padding: 15px 0;
+}
+
+/* nav link base */
+.nav-link {
+  position: relative;
+  color: white !important;
+  font-weight: 500;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+/* hover naik */
+.nav-link:hover {
+  color: #ffe6f0 !important;
+  transform: translateY(-2px);
+}
+
+/* underline animasi */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: white;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link.active {
+  font-weight: 700;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+  background: linear-gradient(135deg, #ffe6f0, #ffd6eb);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== CARD ===== */
+.card {
+  border: none;
+  border-radius: 20px;
+}
+
+.card-header {
+  background: #ff85c1;
+  color: white;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  text-align: center;
+}
+
+/* ===== BUTTON ===== */
+.btn-pink {
+  background-color: #ff69b4;
+  color: white;
+  border-radius: 20px;
+}
+
+.btn-pink:hover {
+  background-color: #ff1493;
+  color: white;
+}
+
+.btn-secondary {
+  border-radius: 20px;
+}
+
+/* ===== FORM ===== */
+.form-control,
+.form-select {
+  border-radius: 15px;
+}
+
+/* ===== CONTACT PROFILE ===== */
+
+.profile-contact {
+  border-top: 1px solid #ffd6eb;
+  padding-top: 20px;
+}
+
+.profile-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ff69b4;
+}
+
+.instagram-link {
+  font-weight: 600;
+  color: #ff1493;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.instagram-link:hover {
+  color: #c71585;
+}
