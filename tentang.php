@@ -14,7 +14,7 @@ require 'connection.php';
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- CSS SENDIRI -->
-    <link rel="stylesheet" href="/perpustakaan/assets/css/digify.css">
+    <link rel="stylesheet" href="assets/css/digify.css">
 </head>
 
 <body>
@@ -85,7 +85,7 @@ require 'connection.php';
 
         <!-- FOTO -->
         <div>
-            <img src="/perpustakaan/assets/img/profile.jpeg"
+            <img src="assets/img/profile.jpeg"
      class="rounded-circle shadow"
      style="width:130px; height:130px; object-fit:cover;" />
         </div>
