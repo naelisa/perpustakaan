@@ -2,8 +2,8 @@
 
 $host = 'localhost';
 $dbname = 'perpustakaan';
-$username = 'root';
-$password = '';
+$username = 'perpususer';
+$password = 'password123';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $username, $password);
