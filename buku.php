@@ -28,133 +28,7 @@ $kategori = $pdo->query("SELECT * FROM kategori ORDER BY nama_kategori ASC")
     <link rel="stylesheet" 
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-        body {
-            background: linear-gradient(135deg, #ffe6f0, #ffd6eb);
-            font-family: 'Segoe UI', sans-serif;
-        }
-
-        .navbar {
-            background-color: #ff69b4 !important;
-            padding: 15px 0;
-        }
-
-        .logo-d {
-  font-family: 'Cinzel', serif;
-  font-size: 44px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-        .navbar-brand {
-            color: white !important;
-            font-weight: 700;
-            font-size: 35px;
-            letter-spacing: 1px;
-        }
-
-        /* NAV LINK EFFECT */
-.nav-link {
-    position: relative;
-    color: white !important;
-    font-weight: 500;
-    margin-left: 20px;
-    transition: all 0.3s ease;
-}
-
-/* Hover naik dikit */
-.nav-link:hover {
-    color: #ffe6f0 !important;
-    transform: translateY(-2px);
-}
-
-/* Garis animasi bawah */
-.nav-link::after {
-    content: "";
-    position: absolute;
-    width: 0%;
-    height: 2px;
-    bottom: -4px;
-    left: 0;
-    background-color: white;
-    transition: 0.3s ease;
-}
-
-.nav-link:hover::after {
-    width: 100%;
-}
-
-/* ACTIVE PAGE */
-.nav-link.active {
-    font-weight: 700;
-}
-
-.nav-link.active::after {
-    width: 100%;
-}
-
-        .page-title {
-    color: #ff69b4;
-    font-weight: 700;
-    text-align: center;
-    margin-bottom: 25px;
-}
-        .search-bar {
-    background: white;
-    border-radius: 50px;
-    padding: 10px 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-}
-
-.search-input {
-    border: none;
-    outline: none;
-}
-
-.search-input:focus {
-    box-shadow: none;
-}
-
-        .card {
-            border: none;
-            border-radius: 20px;
-        }
-
-        .table thead {
-            background-color: #ffb6d9;
-        }
-
-        .btn-pink {
-            background-color: #ff69b4;
-            color: white;
-            border-radius: 20px;
-        }
-
-        .btn-pink:hover {
-            background-color: #ff1493;
-            color: white;
-        }
-
-        .btn-edit {
-            background-color: #ffc0cb;
-            border: none;
-        }
-
-        .btn-edit:hover {
-            background-color: #ffb6c1;
-        }
-
-        .btn-delete {
-            background-color: #ff4d6d;
-            border: none;
-            color: white;
-        }
-
-        .btn-delete:hover {
-            background-color: #e63950;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/digify.css">
 </head>
 
 <body>
@@ -240,7 +114,7 @@ if($search != '') {
 } else {
 
     $countStmt = $pdo->prepare("
-        SELECT COUNT(*) FROM buku 
+        SELECT COUNT(*) FROM buku
         WHERE id_kategori = ?
     ");
     $countStmt->execute([$kat['id_kategori']]);

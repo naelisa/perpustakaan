@@ -79,6 +79,27 @@ body {
 }
 
 /* ===== BUTTON ===== */
+/* ===== EDIT BUTTON ===== */
+.btn-edit {
+  background-color: #ffc0cb;
+  border: none;
+}
+
+.btn-edit:hover {
+  background-color: #ffb6c1;
+}
+
+/* ===== DELETE BUTTON ===== */
+.btn-delete {
+  background-color: #ff4d6d;
+  border: none;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #e63950;
+}
+
 .btn-pink {
   background-color: #ff69b4;
   color: white;
@@ -92,6 +113,47 @@ body {
 
 .btn-secondary {
   border-radius: 20px;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+  color: #ff69b4;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* ===== TABLE HEADER ===== */
+.table thead {
+  background-color: #ffb6d9;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-bar {
+  background: white;
+  border-radius: 50px;
+  padding: 10px 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.search-input {
+  border: none;
+  outline: none;
+}
+
+.search-input:focus {
+  box-shadow: none;
+}
+
+/* ===== HIGHLIGHT ===== */
+.highlight-text {
+  color: #ff1493;
+  font-weight: bold;
+}
+
+.highlight-bg {
+  background: #ffb6d9;
+  font-weight: bold;
 }
 
 /* ===== FORM ===== */
